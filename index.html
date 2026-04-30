@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetris Tour AZERTY</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header>
+      <div class="logo">Tetris Tour AZERTY</div>
+      <div class="subtitle">Empilez les blocs, effacez les lignes, et battez le record.</div>
+    </header>
+
+    <main>
+      <section class="game-panel">
+        <canvas id="tetrisCanvas" width="300" height="600"></canvas>
+        <div class="info-panel">
+          <div class="scoreboard">
+            <span>Score:</span> <strong id="score">0</strong>
+          </div>
+          <div class="scoreboard">
+            <span>Lignes:</span> <strong id="lines">0</strong>
+          </div>
+          <div class="scoreboard">
+            <span>Niveau:</span> <strong id="level">1</strong>
+          </div>
+          <div class="status" id="status">Utilisez Q/D pour bouger, S pour descendre plus vite, espace pour tourner, shift pour chute instantanée.</div>
+          <button id="restartButton">Redémarrer</button>
+        </div>
+      </section>
+
+      <section class="controls">
+        <h2>Comment Jouer</h2>
+        <ul>
+          <li>Déplacez les pièces avec Q (gauche) et D (droite).</li>
+          <li>Appuyez sur S pour descendre plus rapidement.</li>
+          <li>Appuyez sur espace pour tourner la pièce.</li>
+          <li>Appuyez sur shift pour chute instantanée.</li>
+          <li>Effacez une ou plusieurs lignes horizontales pour marquer des points.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
